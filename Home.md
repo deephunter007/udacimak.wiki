@@ -8,21 +8,21 @@ How to use udacimak on windows for Render.
 
 2. Check the Environment Variables for including node.js path
 
-![](images/1.png)![](https://raw.githubusercontent.com/deephunter007/udacimak/master/images/1.png)
+![](https://raw.githubusercontent.com/deephunter007/udacimak/master/images/1.png)
 
 3. Open a command prompt window
 
-![](images/1.png)![](https://raw.githubusercontent.com/deephunter007/udacimak/master/images/2.png)
+![](https://raw.githubusercontent.com/deephunter007/udacimak/master/images/2.png)
 
 4. Installing udacimak using this command
 
 `npm install -g udacimak`
 
-![](images/1.png)![](https://raw.githubusercontent.com/deephunter007/udacimak/master/images/3.png)
+![](https://raw.githubusercontent.com/deephunter007/udacimak/master/images/3.png)
 
 5. Go to that path where udacimak downloaded
 
-![](images/1.png)![](https://raw.githubusercontent.com/deephunter007/udacimak/master/images/4.png)
+![](https://raw.githubusercontent.com/deephunter007/udacimak/master/images/4.png)
 
 6. Finally you can convert json file into HTML or mp4 by the following command.
 
