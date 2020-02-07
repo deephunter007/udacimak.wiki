@@ -1,1 +1,1 @@
-Welcome to the udacimak wiki!
+How to use udacimak on windows for Render
