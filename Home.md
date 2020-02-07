@@ -8,4 +8,4 @@ How to use udacimak on windows for Render.
 
 2. Check the Environment Variables for path 
 
-![](deephunter007/udacimak/images/1.PNG)
+![](images/1.png)![](deephunter007/udacimak/images/1.png)
